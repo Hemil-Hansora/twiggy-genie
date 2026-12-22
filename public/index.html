@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Twiggy Genie · Kitchen desk</title
+  ><link rel="stylesheet" href="/style.css" />
+  <header>
+    <strong>✳ twiggy</strong><span>GENIE / FOOD DELIVERY</span
+    ><button id="account">My profile</button>
+  </header>
+  <main>
+    <section>
+      <small id="locationLabel">KITCHEN DESK</small>
+      <h1>What sounds <i>good?</i></h1>
+      <p>Tell Genie what you’re craving, your budget, and when you want it.</p>
+      <div class="chips">
+        <button>Something spicy under ₹300</button
+        ><button>A light Jain lunch</button
+        ><button>A dessert under ₹150</button>
+      </div>
+      <div id="history" aria-live="polite"></div>
+      <form id="composer">
+        <input
+          id="prompt"
+          required
+          placeholder="Ask Genie for a dish…"
+          aria-label="Your request"
+        /><button aria-label="Send request">Send ↗</button>
+      </form>
+    </section>
+    <aside>
+      <small>ORDER SLIP</small>
+      <h2>Your cart</h2>
+      <div id="items">Your cart is empty.</div>
+      <footer><b>Total</b><b id="total">₹0</b></footer>
+    </aside>
+  </main>
+  <dialog id="modal">
+    <form id="profile">
+      <h2>Your kitchen profile</h2>
+      <label
+        >City<select name="city">
+          <option>Bengaluru</option>
+          <option>Mumbai</option>
+          <option>Delhi</option>
+          <option>Hyderabad</option>
+          <option>Chennai</option>
+          <option>Pune</option>
+        </select></label
+      ><label
+        >Diet<select name="diet">
+          <option value="veg">Vegetarian</option>
+          <option value="jain">Jain</option>
+          <option value="eggetarian">Eggetarian</option>
+          <option value="nonveg">Non-vegetarian</option>
+        </select></label
+      ><label>Allergens (comma separated)<input name="allergens" /></label
+      ><label
+        >Delivery address<input name="address" value="City centre" /></label
+      ><label>Latitude<input name="lat" type="number" step="any" /></label
+      ><label>Longitude<input name="lng" type="number" step="any" /></label
+      ><label
+        >Default budget (₹)<input
+          name="budget"
+          type="number"
+          min="1"
+          value="500"
+          required /></label
+      ><label>Email for account<input name="email" type="email" /></label
+      ><label>Password<input name="password" type="password" /></label>
+      <p id="notice"></p>
+      <div class="chips">
+        <button value="guest">Start as guest</button
+        ><button value="signup">Sign up</button
+        ><button value="login">Log in</button
+        ><button value="save">Save profile</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="/app.js" type="module"></script>
+</html>

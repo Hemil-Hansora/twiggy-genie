@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f5ec;
+  color: #203e31;
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+}
+header {
+  border-bottom: 1px solid #c4c8b9;
+  padding: 16px 6vw;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+header strong {
+  font: bold 38px Georgia;
+  letter-spacing: -3px;
+}
+header span,
+small {
+  font: 700 11px monospace;
+  letter-spacing: 2px;
+}
+header button {
+  margin-left: auto;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  background: #fffdf6;
+  color: inherit;
+  border: 1px solid #bfcbba;
+  border-radius: 20px;
+  padding: 7px 16px;
+}
+button:hover {
+  background: #e2ebd7;
+}
+main {
+  max-width: 1220px;
+  margin: 65px auto;
+  padding: 0 5%;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 6%;
+}
+h1 {
+  font: clamp(48px, 6vw, 88px)/1 Georgia;
+  letter-spacing: -4px;
+  margin: 22px 0;
+}
+h1 i {
+  color: #a4492b;
+}
+h2 {
+  font: 36px Georgia;
+  margin: 10px 0 24px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips button {
+  font-size: 14px;
+}
+aside {
+  background: #fffdf5;
+  border-top: 6px solid #a4492b;
+  box-shadow: 0 7px 20px #303e2310;
+  padding: 28px;
+  align-self: start;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed #a5ac99;
+  margin-top: 30px;
+  padding-top: 15px;
+}
+#history {
+  margin: 30px 0;
+  max-height: 45vh;
+  overflow: auto;
+  white-space: pre-line;
+}
+#history div {
+  padding: 9px 0;
+}
+#history small {
+  display: block;
+  color: #646c5d;
+  letter-spacing: 0.2px;
+}
+#composer {
+  display: flex;
+  gap: 8px;
+  background: white;
+  border: 1px solid #a6b39e;
+  border-radius: 12px;
+  padding: 8px;
+}
+#composer input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  padding: 8px;
+}
+#composer button {
+  background: #203e31;
+  color: white;
+}
+dialog {
+  max-width: min(460px, 95vw);
+  border: 1px solid #bdc4af;
+  border-radius: 14px;
+  background: #fbfaf4;
+  color: inherit;
+  padding: 25px;
+}
+dialog::backdrop {
+  background: #1b352961;
+}
+label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+label input,
+label select {
+  width: 100%;
+  border: 1px solid #bbc3b6;
+  border-radius: 5px;
+  padding: 5px;
+}
+#notice {
+  color: #a13929;
+}
+@media (max-width: 760px) {
+  main {
+    grid-template-columns: 1fr;
+    margin: 30px auto;
+    gap: 25px;
+  }
+  header span {
+    display: none;
+  }
+}
