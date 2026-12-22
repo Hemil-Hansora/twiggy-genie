@@ -2,6 +2,10 @@
 
 Order from 120 restaurants across six Indian cities through a browser or an MCP client. The repository includes the supplied catalogue, 3,000 dishes and 40 evaluation intents.
 
+## Hosted demo
+
+[Open Genie](https://fb723de1174e06.app.lhr.life) or connect your MCP client to `https://fb723de1174e06.app.lhr.life/mcp`. This temporary tunnel depends on the workspace host and its domain can rotate. Use the same origin for the evaluation token endpoint.
+
 ## Run locally
 
 Use Node 24 or newer. From the repository root:
